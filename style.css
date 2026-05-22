@@ -1,0 +1,207 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    font-family: "Poppins", sans-serif;
+    box-sizing: border-box;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+header {
+    background-image: url("images/BG.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    min-height: 100vh;
+}
+
+h1 {
+    color: white;
+    padding-left: 20%;
+    font-size: 48px;
+    font-weight: normal;
+}
+
+span {
+    font-size: medium;
+}
+
+.intro-text {
+    padding-top: 42px;
+}
+
+.black-container {
+    background-color: black;
+    color: white;
+    padding: 20px;
+}
+
+.black-container h2 {
+    font-size: 52px;
+    text-align: center;
+    font-weight: normal;
+}
+
+.black-container h2 span {
+    font-size: 72px;
+}
+
+.services-conatiner {
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    padding: 40px;
+    gap: 30px;
+}
+
+.service-box {
+    width: 352px;
+    border: 1px solid grey;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+}
+
+.service-box img {
+    height: 250px;
+    width: 350px;
+    border-radius: 15px 15px 0 0;
+}
+
+.service-box-info {
+    padding: 20px;
+}
+
+.service-box-info p {
+    margin-top: 10px;
+}
+
+.contact-about-container {
+    display: flex;
+    min-height: 350px;
+    margin-top: 40px;
+}
+
+.contact,
+.about {
+    width: 100%;
+    padding: 40px;
+}
+
+.contact {
+    background-color: rgba(67, 101, 16, 0.79);
+    color: white;
+}
+
+.about {
+    background-color: rgb(136, 47, 6);
+    color: white;
+}
+
+.contact h1,
+.about h1 {
+    font-size: 60px;
+
+}
+
+.contact p,
+.about p {
+    font-size: 18px;
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+
+/* Mobile Responsive */
+
+/* =========================
+   HEADER RESPONSIVE
+========================= */
+
+@media (max-width: 992px) {
+    h1 {
+        font-size: 36px;
+        padding-left: 10%;
+    }
+
+    .black-container h2 {
+        font-size: 40px;
+    }
+
+    .black-container h2 span {
+        font-size: 50px;
+    }
+}
+
+/* =========================
+   SERVICES SECTION
+========================= */
+
+@media (max-width: 768px) {
+    .services-conatiner {
+        flex-direction: column;
+        align-items: center;
+        gap: 25px;
+        padding: 20px;
+    }
+
+    .service-box {
+        width: 90%;
+    }
+
+    .service-box img {
+        width: 100%;
+        height: auto;
+    }
+}
+
+/* =========================
+   CONTACT + ABOUT SECTION
+========================= */
+
+@media (max-width: 768px) {
+    .contact-about-container {
+        flex-direction: column;
+    }
+
+    .contact,
+    .about {
+        width: 100%;
+        padding: 30px;
+    }
+
+    .contact h1,
+    .about h1 {
+        font-size: 40px;
+    }
+}
+
+/* =========================
+   SMALL MOBILE (<=480px)
+========================= */
+
+@media (max-width: 480px) {
+    h1 {
+        font-size: 28px;
+        padding-left: 5%;
+    }
+
+    .black-container h2 {
+        font-size: 28px;
+    }
+
+    .black-container h2 span {
+        font-size: 36px;
+    }
+
+    .service-box {
+        width: 100%;
+    }
+
+    .contact h1,
+    .about h1 {
+        font-size: 32px;
+    }
+}
